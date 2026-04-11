@@ -1,3 +1,7 @@
+# 1.0.7
+
+* kill ios suppor
+
 # 1.0.6
 
 * ort
