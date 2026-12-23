@@ -1,9 +1,9 @@
 {
-	"geode": "5.5.2",
+	"geode": "6.1.0",
 	"gd": {
-		"win": "2.2081",
-		"android": "2.2081",
-		"mac": "2.2081"
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091"
 	},
 	"id": "zilko.clickable_dots",
 	"links": {
@@ -18,7 +18,7 @@
 		"bugfix"
 	],
 	"name": "Clickable Dots",
-	"version": "v1.0.7",
+	"version": "v1.0.8",
 	"developer": "Zilko",
 	"description": "Lets you click these page dots",
 	"settings": {
